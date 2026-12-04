@@ -1,0 +1,10 @@
+{
+	"id": "gui_extended_wreck_info",
+	"version": "1.0.0",
+	"display_name": "Extended Wreck Info",
+	"author": "OmarElabd",
+	"discord_link": "",
+	"github_link": "https://github.com/OmarElabd/bar-extended-wreck-info",
+	"description": "Shows rank chevrons over wrecks and adds the unit's rank, XP, resurrection cost and veterancy bonuses to the info panel when you hover a wreck.",
+	"last_updated": "2026-12-04T05:18:47.000Z"
+}
